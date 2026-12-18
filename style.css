@@ -17,3 +17,5 @@ footer{margin-top:32px;padding-top:12px;border-top:1px solid var(--border);font-
 .btn{display:inline-block;border:1px solid var(--border);padding:.4rem .7rem;border-radius:6px}
 img.headshot{width:150px;border-radius:8px;margin-bottom:12px}
 ul{padding-left:1.1rem}
+.papers li { margin-bottom: 0.6em; }
+.papers .muted { display: block; font-size: 0.9em; }
